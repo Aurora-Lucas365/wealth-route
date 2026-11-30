@@ -2,6 +2,8 @@
 
 财富路线是一个在浏览器里运行的个人财务工作台。把不同账户的收支放进同一本账，再用月度趋势、消费占比和财富地图回答三个问题：钱从哪来，花到了哪，还剩多少。项目用原生 JavaScript、HTML 和 CSS 编写，构建后是一份可以离线打开的网页。
 
+[打开在线演示](https://aurora-lucas365.github.io/wealth-route/) · [下载离线网页](https://raw.githubusercontent.com/Aurora-Lucas365/wealth-route/main/docs/index.html)
+
 ## 可以做什么
 
 - **记账与归类**。记录收入、支出、退款和账户互转。用途不明的消费进入待分类清单，留待核对。
@@ -12,7 +14,7 @@
 ## 快速试用
 
 1. 下载源码并解压，用 Chrome 或 Edge 打开 [docs/index.html](docs/index.html)。页面会先展示虚构样例，可以直接浏览报表。
-2. 点「开始自己的空账本」，在「财富地图」添加账户，再用「＋ 记一笔」保存第一笔流水。也可以选「导入账单」上传本地文件，在预览后确认入账。
+2. 点「开始自己的空账本」，在「财富地图」添加账户，再用「＋ 记一笔」保存第一笔流水。也可以点「导入账单」选择本地文件，在预览后确认入账。
 3. 想试用表格导入时，可以使用 [示例账单.csv](示例账单.csv)。表里有收入、两笔同额消费和一笔退款，适合验证分类和重复识别。
 
 ## 从源码构建
@@ -20,6 +22,8 @@
 需要 Node.js 22.13 或更高版本。仓库中的 `docs/index.html` 是已构建成品。修改源码后，运行以下命令重新生成网页。
 
 ```sh
+git clone https://github.com/Aurora-Lucas365/wealth-route.git
+cd wealth-route
 npm install
 npm run build
 ```
