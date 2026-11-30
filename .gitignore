@@ -1,0 +1,11 @@
+node_modules/
+*.json
+!package.json
+!package-lock.json
+*.xlsx
+*.pdf
+*.csv
+!示例账单.csv
+*.zip
+*私有*
+*备份*

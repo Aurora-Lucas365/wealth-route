@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>财富路线 · 个人财务工作台</title>
+  <style>/* APP_CSS */</style>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><span class="mark" aria-hidden="true">↗</span><div><strong>财富路线</strong><small id="editionName">个人财务工作台</small></div></div>
+      <div class="nav-label">工作区</div>
+      <nav aria-label="主要页面" id="nav"></nav>
+      <div class="sidebar-bottom"><div id="storage"></div><div class="version">财富路线 0.6.1</div></div>
+    </aside>
+    <main>
+      <header class="top">
+        <div><div class="kicker">我的财务空间</div><h1 id="pageTitle">总览</h1></div>
+        <div class="actions"><button class="quiet mode" id="mode"></button><button data-action="import" class="quiet">导入账单</button><button data-action="entry" class="primary">＋ 记一笔</button></div>
+      </header>
+      <div id="content"></div>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialogTitle"><div id="dialogBody"></div></dialog>
+  <div id="toast" role="status" hidden></div>
+  <input id="csvFile" type="file" accept=".csv,.tsv,text/csv" hidden>
+  <input id="jsonFile" type="file" accept=".json,application/json" hidden>
+  <input id="planFile" type="file" accept=".json,application/json" hidden>
+  <input id="statementFiles" type="file" multiple accept=".xlsx,.docx,.csv,.tsv,.pdf,.md,.markdown,.txt" hidden>
+  <input id="analysisFile" type="file" accept=".json,application/json" hidden>
+  <script>/* APP_CORE */</script>
+  <script>/* APP_CLASSIFY */</script>
+  <script>/* APP_ZIP */</script>
+  <script>/* APP_PDF */</script>
+  <script>/* APP_STATEMENTS */</script>
+  <script>const preloadedStatement = /* APP_ANALYSIS */;</script>
+  <script>const privateProfile = /* APP_PROFILE */;</script>
+  <script>/* APP_UI */</script>
+</body>
+</html>

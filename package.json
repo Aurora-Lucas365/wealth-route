@@ -1,0 +1,12 @@
+{
+  "name": "wealth-route",
+  "version": "0.6.1",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs docs/index.html"
+  },
+  "dependencies": {
+    "jszip": "3.10.1",
+    "pdfjs-dist": "5.6.205"
+  }
+}
